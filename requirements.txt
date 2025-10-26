@@ -1,0 +1,26 @@
+# Framework principal
+Django==5.0.0
+djangorestframework==3.14.0
+
+# Base de datos
+psycopg2-binary==2.9.9
+
+# Testing
+pytest==7.4.0
+pytest-django==4.5.2
+pytest-cov==4.1.0
+behave==1.2.6
+behave-django==1.4.0
+coverage==7.2.0
+
+# Generación de datos de prueba
+factory-boy==3.3.0
+Faker==19.0.0
+
+# Utilidades
+python-dotenv==1.0.0
+django-cors-headers==4.0.0
+
+# Calidad de código
+flake8==6.0.0
+black==23.3.0
